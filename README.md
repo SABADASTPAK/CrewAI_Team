@@ -41,6 +41,7 @@ uv sync
 Create a `.env` file in the project root:
 
 OPENAI_API_KEY=your_key_here
+
 ANTHROPIC_API_KEY=your_key_here
 
 Make sure Docker Desktop is running (required for agents with code execution enabled).
